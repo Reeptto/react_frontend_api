@@ -32,7 +32,7 @@ function Register() {
 
         localStorage.setItem('token', response.data.token);
         toast.success('Registrasi Berhasil!');
-        navigate('/dashboard');
+        navigate('/login');
     } catch (error) {
     console.error("Detail Error:", error.response?.data);
       
